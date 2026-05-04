@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Mooli&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Mooli", sans-serif;
+}
+
+nav {
+  background-color: #f8f8f8;
+  padding: 15px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav_links {
+  font-size: 16px;
+  display: flex;
+  gap: 50px;
+}
+.nav_links > a {
+  text-decoration: none;
+  color: #4f5661;
+  font-weight: 500;
+}
+.nav_links > a:hover {
+  color: #007bff;
+}
+.contact_btn {
+  border: none;
+  background-color: #3485fe;
+  color: white;
+  padding: 15px 40px;
+  font-family: "Mooli", sans-serif !important;
+  border-radius: 5px;
+}
+
+footer {
+  padding:  60px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+background: linear-gradient(180deg, #EBF7FF 0%, #F9FCFF 100%);
+  justify-content: center;
+  align-items: center;
+}
+
+.footer_subtext{
+    width: 429.685px;
+    font-size: 14px;
+    color: #4F5661;
+    text-align: center;
+}
+.news_letter{
+    display: flex;
+    border-bottom: 1px solid #D9DFE5; 
+    width: 100%;
+    gap: 10px;
+    padding: 20px 0px;
+    margin-bottom: 20px;
+    justify-content: center ;
+}
+
+.news_letter input{
+    width: 30%;
+    padding: 10px;
+outline: none;
+    border: 1px solid #D9DFE5;
+      font-family: "Mooli", sans-serif !important;
+    border-radius: 5px;
+}
+
+.copy_right{
+    text-align: center;
+    color: #4F5661;
+    font-size: 12px;
+    text-transform: capitalize;
+    padding-bottom: 20px;
+}
+
+/* header */
+.header_css{
+   
+    padding: 60px;
+background: #0D1232;
+}
